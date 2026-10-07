@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "latestAppVersion": "1.9.74",
+  "latestAppVersion": "1.9.75",
   "latestAppSummary": {
-    "ko": "특정 위치 실행 조건 추가",
-    "en": "Added specific-location run condition",
-    "zh": "新增特定位置执行条件",
-    "ja": "特定の場所での実行条件を追加",
-    "hi": "विशिष्ट स्थान निष्पादन शर्त जोड़ी गई",
-    "es": "Condición de ejecución por ubicación específica",
-    "pt": "Condição de execução por local específico",
-    "de": "Ausführungsbedingung für bestimmten Ort hinzugefügt"
+    "ko": "잠금 해제 조건·3초 실행 확인",
+    "en": "Unlock condition and 3s launch confirm",
+    "zh": "解锁条件与3秒启动确认",
+    "ja": "ロック解除条件と3秒起動確認",
+    "hi": "अनलॉक शर्त और 3 सेकंड पुष्टि",
+    "es": "Condición de desbloqueo y confirmación 3s",
+    "pt": "Condição de desbloqueio e confirmação 3s",
+    "de": "Entsperrbedingung und 3-Sekunden-Bestätigung"
   },
 
 "announcements": [
