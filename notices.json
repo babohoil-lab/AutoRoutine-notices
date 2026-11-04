@@ -1,18 +1,42 @@
 {
   "version": 1,
-  "latestAppVersion": "1.9.98",
+  "latestAppVersion": "1.10.49",
   "latestAppSummary": {
-    "ko": "내보내기·불러오기 버그 패치",
-    "en": "Export/import bug fix",
-    "zh": "导出/导入错误修复",
-    "ja": "書き出し・読み込みの不具合修正",
-    "hi": "निर्यात/आयात बग ठीक",
-    "es": "Corrección de errores al exportar/importar",
-    "pt": "Correção de bugs ao exportar/importar",
-    "de": "Fehlerbehebung Export/Import"
+    "ko": "차량 관리 기능 제공",
+    "en": "Vehicle manager feature available",
+    "zh": "提供车辆管理功能",
+    "ja": "車両管理機能を提供",
+    "hi": "वाहन प्रबंधन सुविधा उपलब्ध",
+    "es": "Función de gestión de vehículos disponible",
+    "pt": "Recurso de gestão de veículos disponível",
+    "de": "Fahrzeugverwaltung verfügbar"
   },
 
 "announcements": [
+    {
+      "id": "notice_car_log_2026_11_05",
+      "date": "2026-11-05",
+      "title": {
+        "ko": "차량 관리 기능 제공",
+        "en": "Vehicle manager feature available",
+        "zh": "提供车辆管理功能",
+        "ja": "車両管理機能を提供",
+        "hi": "वाहन प्रबंधन सुविधा उपलब्ध",
+        "es": "Función de gestión de vehículos disponible",
+        "pt": "Recurso de gestão de veículos disponível",
+        "de": "Fahrzeugverwaltung verfügbar"
+      },
+      "body": {
+        "ko": "사이드바의 차량 관리에서 정비·주유·보험검사등록 기록을 남길 수 있습니다.",
+        "en": "Use Vehicle manager in the sidebar to log maintenance, fuel, and insurance/inspection records.",
+        "zh": "可在侧栏的车辆管理中记录维修、加油与保险检验注册。",
+        "ja": "サイドバーの車両管理で整備・給油・保険車検登録の記録を残せます。",
+        "hi": "साइडबार के वाहन प्रबंधन में मेंटेनेंस, ईंधन और बीमा/जाँच रिकॉर्ड रखें।",
+        "es": "En Gestión de vehículos del menú puedes registrar mantenimiento, combustible y seguro/inspección.",
+        "pt": "Em Gestão de veículos no menu você pode registrar manutenção, combustível e seguro/inspeção.",
+        "de": "Unter Fahrzeugverwaltung in der Seitenleiste können Sie Wartung, Tanken und Versicherung/Prüfung erfassen."
+      }
+    },
     {
       "id": "notice_free_pro_2026_09_28",
       "date": "2026-09-28",
