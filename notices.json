@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "latestAppVersion": "1.10.49",
+  "latestAppVersion": "1.10.69",
   "latestAppSummary": {
-    "ko": "차량 관리 기능 제공",
-    "en": "Vehicle manager feature available",
-    "zh": "提供车辆管理功能",
-    "ja": "車両管理機能を提供",
-    "hi": "वाहन प्रबंधन सुविधा उपलब्ध",
-    "es": "Función de gestión de vehículos disponible",
-    "pt": "Recurso de gestão de veículos disponível",
-    "de": "Fahrzeugverwaltung verfügbar"
+    "ko": "루틴 저장 직후 즉시 실행 방지·충전 재연결 수정",
+    "en": "No auto-run right after save; charge replug fix",
+    "zh": "保存后不立即自动执行；充电重插修复",
+    "ja": "保存直後の即時実行防止・充電再接続修正",
+    "hi": "सेव के तुरंत बाद ऑटो रन नहीं; चार्ज रीप्लग सुधार",
+    "es": "Sin autoejecución tras guardar; corrección al reconectar carga",
+    "pt": "Sem execução automática após salvar; correção ao religar carga",
+    "de": "Kein Sofortstart nach Speichern; Lade-Reconnect-Fix"
   },
 
 "announcements": [
