@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "latestAppVersion": "1.10.97",
+  "latestAppVersion": "1.10.98",
   "latestAppSummary": {
-    "ko": "바로가기 지도 다중 선택·중앙에서 내비 선택",
-    "en": "Shortcuts: multi-select maps with center picker",
-    "zh": "快捷方式可多选地图，中央选择导航",
-    "ja": "ショートカットで地図を複数選択・中央でナビ選択",
-    "hi": "शॉर्टकट: मल्टी मैप चयन व सेंटर पिकर",
-    "es": "Atajos: varias mapas y selector central",
-    "pt": "Atalhos: vários mapas e seletor central",
-    "de": "Kurzbefehle: Mehrfach-Kartenwahl mit Mittel-Picker"
+    "ko": "바로가기 다중 내비 아이콘 간격 확대",
+    "en": "Wider spacing for multi-map shortcut icons",
+    "zh": "快捷方式多地图图标间距加大",
+    "ja": "ショートカット複数ナビアイコンの間隔を拡大",
+    "hi": "मल्टी मैप शॉर्टकट आइकन अंतर बढ़ाया",
+    "es": "Más espacio entre iconos multi-mapa",
+    "pt": "Mais espaço entre ícones multi-mapa",
+    "de": "Mehr Abstand zwischen Mehrfach-Navi-Icons"
   },
 
 "announcements": [
