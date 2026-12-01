@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "latestAppVersion": "1.10.69",
+  "latestAppVersion": "1.10.95",
   "latestAppSummary": {
-    "ko": "루틴 저장 직후 즉시 실행 방지·충전 재연결 수정",
-    "en": "No auto-run right after save; charge replug fix",
-    "zh": "保存后不立即自动执行；充电重插修复",
-    "ja": "保存直後の即時実行防止・充電再接続修正",
-    "hi": "सेव के तुरंत बाद ऑटो रन नहीं; चार्ज रीप्लग सुधार",
-    "es": "Sin autoejecución tras guardar; corrección al reconectar carga",
-    "pt": "Sem execução automática após salvar; correção ao religar carga",
-    "de": "Kein Sofortstart nach Speichern; Lade-Reconnect-Fix"
+    "ko": "공지 새로고침 개선·미설치 내비 지도 선택 비활성",
+    "en": "More reliable notice refresh; disable uninstalled nav apps in map picker",
+    "zh": "公告刷新更可靠；地图选择中禁用未安装导航应用",
+    "ja": "お知らせ再取得を改善・未インストールナビを地図選択で無効化",
+    "hi": "नोटिस रीफ़्रेश सुधार; मैप चयन में अनइंस्टॉल्ड नेव अक्षम",
+    "es": "Aviso más fiable; desactivar navegación no instalada en el selector",
+    "pt": "Aviso mais confiável; desativar navegação não instalada no seletor",
+    "de": "Zuverlässigere Hinweis-Aktualisierung; fehlende Navis in Kartenauswahl deaktivieren"
   },
 
 "announcements": [
