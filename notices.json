@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "latestAppVersion": "1.10.98",
+  "latestAppVersion": "1.10.99",
   "latestAppSummary": {
-    "ko": "바로가기 다중 내비 아이콘 간격 확대",
-    "en": "Wider spacing for multi-map shortcut icons",
-    "zh": "快捷方式多地图图标间距加大",
-    "ja": "ショートカット複数ナビアイコンの間隔を拡大",
-    "hi": "मल्टी मैप शॉर्टकट आइकन अंतर बढ़ाया",
-    "es": "Más espacio entre iconos multi-mapa",
-    "pt": "Mais espaço entre ícones multi-mapa",
-    "de": "Mehr Abstand zwischen Mehrfach-Navi-Icons"
+    "ko": "중앙 지도 선택 아이콘 약 1.2배 확대",
+    "en": "Center map-picker icons enlarged (~1.2×)",
+    "zh": "中央地图选择图标约放大 1.2 倍",
+    "ja": "中央の地図選択アイコンを約1.2倍に拡大",
+    "hi": "सेंटर मैप पिकर आइकन ~1.2× बड़ा",
+    "es": "Iconos del selector central ~1,2× más grandes",
+    "pt": "Ícones do seletor central ~1,2× maiores",
+    "de": "Mittel-Kartenpicker-Icons ca. 1,2× größer"
   },
 
 "announcements": [
