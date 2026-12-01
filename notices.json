@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "latestAppVersion": "1.10.96",
+  "latestAppVersion": "1.10.97",
   "latestAppSummary": {
-    "ko": "충전 후 Wi-Fi 연결 시 AND 루틴 실행 수정",
-    "en": "Fix AND routine when Wi-Fi connects after charging",
-    "zh": "修复先充电后连 Wi-Fi 时 AND 例程不执行",
-    "ja": "充電後のWi-Fi接続でもANDルーチンが実行されるよう修正",
-    "hi": "चार्ज के बाद Wi-Fi जुड़ने पर AND रूटीन सुधार",
-    "es": "Corrección AND al conectar Wi‑Fi tras cargar",
-    "pt": "Correção AND ao conectar Wi‑Fi após carregar",
-    "de": "AND-Fix: Wi‑Fi nach Ladebeginn löst Routine aus"
+    "ko": "바로가기 지도 다중 선택·중앙에서 내비 선택",
+    "en": "Shortcuts: multi-select maps with center picker",
+    "zh": "快捷方式可多选地图，中央选择导航",
+    "ja": "ショートカットで地図を複数選択・中央でナビ選択",
+    "hi": "शॉर्टकट: मल्टी मैप चयन व सेंटर पिकर",
+    "es": "Atajos: varias mapas y selector central",
+    "pt": "Atalhos: vários mapas e seletor central",
+    "de": "Kurzbefehle: Mehrfach-Kartenwahl mit Mittel-Picker"
   },
 
 "announcements": [
