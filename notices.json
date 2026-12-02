@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "latestAppVersion": "1.11.00",
+  "latestAppVersion": "1.11.01",
   "latestAppSummary": {
-    "ko": "주유 금액 입력 시 천 단위 쉼표로 자릿수 밀림 수정",
-    "en": "Fix fuel amount entry shifted by thousands separators",
-    "zh": "修复加油金额输入因千位分隔符错位",
-    "ja": "給油金額入力で桁区切りにより桁がずれる問題を修正",
-    "hi": "ईंधन राशि में हजार विभाजक से अंक खिसकने की समस्या ठीक",
-    "es": "Corrección de dígitos al escribir importes de combustible",
-    "pt": "Correção de dígitos ao digitar valores de combustível",
-    "de": "Tankbetrag: Tausendertrennzeichen verschiebt Ziffern nicht mehr"
+    "ko": "차량 월간 리포트. 저장 버튼을 눌렀을 때만 파일로 남김",
+    "en": "Monthly vehicle report, saved only when you tap Save",
+    "zh": "车辆月度报告，仅在点击保存时写入文件",
+    "ja": "車両の月次レポート。保存ボタンを押したときだけファイルに残す",
+    "hi": "मासिक वाहन रिपोर्ट, सेव दबाने पर ही फ़ाइल बनती है",
+    "es": "Informe mensual del vehículo; se guarda solo al pulsar Guardar",
+    "pt": "Relatório mensal do veículo; salvo só ao tocar em Salvar",
+    "de": "Monatlicher Fahrzeugbericht; Datei nur beim Speichern"
   },
 
 "announcements": [
