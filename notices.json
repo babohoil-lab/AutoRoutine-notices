@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "latestAppVersion": "1.11.02",
+  "latestAppVersion": "1.11.03",
   "latestAppSummary": {
-    "ko": "리포트 하단 잘림 수정, 주유금액으로 주유량 자동 계산",
-    "en": "Report buttons stay on screen; fuel volume from amount paid",
-    "zh": "月报底部不再被挡住；按加油金额自动算加油量",
-    "ja": "月次レポート下端の見切れ修正、給油金額から給油量を自動計算",
-    "hi": "रिपोर्ट बटन स्क्रीन पर; राशि से ईंधन मात्रा गणना",
-    "es": "Botones del informe visibles; cantidad calculada con el importe",
-    "pt": "Botões do relatório visíveis; quantidade calculada pelo valor",
-    "de": "Bericht-Buttons sichtbar; Menge aus dem Betrag berechnet"
+    "ko": "주유 표는 주유소만 표시, 월간 리포트 창을 위로 이동",
+    "en": "Fuel table shows station only; monthly report dialog moved up",
+    "zh": "加油表只显示加油站，月报窗口上移",
+    "ja": "給油表はスタンド名のみ、月次レポートを上へ",
+    "hi": "ईंधन तालिका में केवल स्टेशन; मासिक रिपोर्ट ऊपर",
+    "es": "La tabla muestra solo la gasolinera; el informe mensual sube",
+    "pt": "A tabela mostra só o posto; o relatório mensal sobe",
+    "de": "Tabelle zeigt nur die Tankstelle; Monatsbericht sitzt höher"
   },
 
 "announcements": [
