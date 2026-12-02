@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "latestAppVersion": "1.11.01",
+  "latestAppVersion": "1.11.02",
   "latestAppSummary": {
-    "ko": "차량 월간 리포트. 저장 버튼을 눌렀을 때만 파일로 남김",
-    "en": "Monthly vehicle report, saved only when you tap Save",
-    "zh": "车辆月度报告，仅在点击保存时写入文件",
-    "ja": "車両の月次レポート。保存ボタンを押したときだけファイルに残す",
-    "hi": "मासिक वाहन रिपोर्ट, सेव दबाने पर ही फ़ाइल बनती है",
-    "es": "Informe mensual del vehículo; se guarda solo al pulsar Guardar",
-    "pt": "Relatório mensal do veículo; salvo só ao tocar em Salvar",
-    "de": "Monatlicher Fahrzeugbericht; Datei nur beim Speichern"
+    "ko": "리포트 하단 잘림 수정, 주유금액으로 주유량 자동 계산",
+    "en": "Report buttons stay on screen; fuel volume from amount paid",
+    "zh": "月报底部不再被挡住；按加油金额自动算加油量",
+    "ja": "月次レポート下端の見切れ修正、給油金額から給油量を自動計算",
+    "hi": "रिपोर्ट बटन स्क्रीन पर; राशि से ईंधन मात्रा गणना",
+    "es": "Botones del informe visibles; cantidad calculada con el importe",
+    "pt": "Botões do relatório visíveis; quantidade calculada pelo valor",
+    "de": "Bericht-Buttons sichtbar; Menge aus dem Betrag berechnet"
   },
 
 "announcements": [
