@@ -2,14 +2,14 @@
   "version": 1,
   "latestAppVersion": "1.11.04",
   "latestAppSummary": {
-    "ko": "충전 후 인터넷이 늦게 붙어도 실행",
-    "en": "Runs when internet connects after charging",
-    "zh": "充电后联网较晚也会运行",
-    "ja": "充電後にネットが遅れても実行",
-    "hi": "चार्ज के बाद इंटरनेट देर से जुड़े तो भी चले",
-    "es": "Se ejecuta si internet llega después de cargar",
-    "pt": "Executa se a internet chegar depois da carga",
-    "de": "Startet, wenn das Internet nach dem Laden kommt"
+    "ko": "오류 수정 업데이트",
+    "en": "Bug fix update",
+    "zh": "错误修复更新",
+    "ja": "不具合修正のアップデート",
+    "hi": "बग सुधार अपडेट",
+    "es": "Actualización de corrección de errores",
+    "pt": "Atualização de correção de erros",
+    "de": "Fehlerbehebungs-Update"
   },
 
 "announcements": [
