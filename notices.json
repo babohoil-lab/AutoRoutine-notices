@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "latestAppVersion": "1.11.03",
+  "latestAppVersion": "1.11.04",
   "latestAppSummary": {
-    "ko": "주유 표는 주유소만 표시, 월간 리포트 창을 위로 이동",
-    "en": "Fuel table shows station only; monthly report dialog moved up",
-    "zh": "加油表只显示加油站，月报窗口上移",
-    "ja": "給油表はスタンド名のみ、月次レポートを上へ",
-    "hi": "ईंधन तालिका में केवल स्टेशन; मासिक रिपोर्ट ऊपर",
-    "es": "La tabla muestra solo la gasolinera; el informe mensual sube",
-    "pt": "A tabela mostra só o posto; o relatório mensal sobe",
-    "de": "Tabelle zeigt nur die Tankstelle; Monatsbericht sitzt höher"
+    "ko": "충전 후 인터넷이 늦게 붙어도 실행",
+    "en": "Runs when internet connects after charging",
+    "zh": "充电后联网较晚也会运行",
+    "ja": "充電後にネットが遅れても実行",
+    "hi": "चार्ज के बाद इंटरनेट देर से जुड़े तो भी चले",
+    "es": "Se ejecuta si internet llega después de cargar",
+    "pt": "Executa se a internet chegar depois da carga",
+    "de": "Startet, wenn das Internet nach dem Laden kommt"
   },
 
 "announcements": [
