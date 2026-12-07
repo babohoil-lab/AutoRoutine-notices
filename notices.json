@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "latestAppVersion": "1.11.05",
+  "latestAppVersion": "1.11.06",
   "latestAppSummary": {
-    "ko": "오류 수정 업데이트",
-    "en": "Bug fix update",
-    "zh": "错误修复更新",
-    "ja": "不具合修正のアップデート",
-    "hi": "बग सुधार अपडेट",
-    "es": "Actualización de corrección de errores",
-    "pt": "Atualização de correção de erros",
-    "de": "Fehlerbehebungs-Update"
+    "ko": "지연·보류 루틴은 실행 전에 원래 조건을 다시 확인합니다.",
+    "en": "Delayed and deferred routines recheck their original conditions before running.",
+    "zh": "延迟或暂缓的例程会在运行前重新检查原触发条件。",
+    "ja": "遅延・保留されたルーティンは、実行前に元の条件を再確認します。",
+    "hi": "देरी से चलने वाली या टाली गई रूटीन चलने से पहले अपनी मूल शर्तों की फिर से जाँच करती हैं।",
+    "es": "Las rutinas retrasadas o aplazadas vuelven a comprobar sus condiciones originales antes de ejecutarse.",
+    "pt": "As rotinas atrasadas ou adiadas voltam a verificar as condições originais antes de serem executadas.",
+    "de": "Verzögerte oder zurückgestellte Routinen prüfen vor der Ausführung erneut ihre ursprünglichen Bedingungen."
   },
 
 "announcements": [
