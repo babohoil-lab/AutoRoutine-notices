@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "latestAppVersion": "1.11.06",
+  "latestAppVersion": "1.11.08",
   "latestAppSummary": {
-    "ko": "지연·보류 루틴은 실행 전에 원래 조건을 다시 확인합니다.",
-    "en": "Delayed and deferred routines recheck their original conditions before running.",
-    "zh": "延迟或暂缓的例程会在运行前重新检查原触发条件。",
-    "ja": "遅延・保留されたルーティンは、実行前に元の条件を再確認します。",
-    "hi": "देरी से चलने वाली या टाली गई रूटीन चलने से पहले अपनी मूल शर्तों की फिर से जाँच करती हैं।",
-    "es": "Las rutinas retrasadas o aplazadas vuelven a comprobar sus condiciones originales antes de ejecutarse.",
-    "pt": "As rotinas atrasadas ou adiadas voltam a verificar as condições originais antes de serem executadas.",
-    "de": "Verzögerte oder zurückgestellte Routinen prüfen vor der Ausführung erneut ihre ursprünglichen Bedingungen."
+    "ko": "인터넷 조건은 실제 접속이 확인되고 3초 유지된 뒤에 앱을 실행합니다.",
+    "en": "Internet routines now launch apps only after working internet is confirmed and stays up for 3 seconds.",
+    "zh": "互联网条件需在确认可实际上网并保持3秒后才会启动应用。",
+    "ja": "インターネット条件は、実際の接続が確認され3秒続いてからアプリを起動します。",
+    "hi": "इंटरनेट रूटीन अब वास्तविक इंटरनेट की पुष्टि होने और 3 सेकंड बने रहने के बाद ही ऐप खोलती हैं।",
+    "es": "Las rutinas de internet abren apps solo cuando se confirma una conexión real que se mantiene 3 segundos.",
+    "pt": "As rotinas de internet abrem apps só depois de confirmar uma conexão real que se mantém por 3 segundos.",
+    "de": "Internet-Routinen starten Apps erst, wenn eine echte Verbindung bestätigt ist und 3 Sekunden besteht."
   },
 
 "announcements": [
