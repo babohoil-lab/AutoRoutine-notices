@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "latestAppVersion": "1.11.09",
+  "latestAppVersion": "1.11.10",
   "latestAppSummary": {
-    "ko": "차량 연비를 기간 누적으로 보고, 무료에서는 기록·즐겨찾기 개수를 제한합니다.",
-    "en": "Vehicle economy is now cumulative by period. Free plan limits records and favorites.",
-    "zh": "车辆油耗改为按期间累计显示，免费版限制记录与收藏数量。",
-    "ja": "車両の燃費を期間累計で表示し、無料版では記録・お気に入り数を制限します。",
-    "hi": "वाहन माइलेज अब अवधि के अनुसार संचयी है। मुफ़्त प्लान में रिकॉर्ड व पसंदीदा सीमित हैं।",
-    "es": "El consumo del vehículo es acumulado por periodo. La versión gratuita limita registros y favoritos.",
-    "pt": "O consumo do veículo agora é acumulado por período. O plano gratuito limita registros e favoritos.",
-    "de": "Fahrzeugverbrauch jetzt kumuliert nach Zeitraum. Die Gratisversion begrenzt Einträge und Favoriten."
+    "ko": "누적 연비에서 km당 비용을 빼고, 기록이 없으면 샘플 주유 기록을 넣습니다.",
+    "en": "Cost per km was removed from economy. Empty car logs get sample fuel records.",
+    "zh": "累计油耗中去掉每公里费用，无记录时提供示例加油记录。",
+    "ja": "累計燃費からkmあたり費用を外し、記録がなければサンプル給油を入れます。",
+    "hi": "माइलेज से प्रति किमी लागत हटाई गई। खाली लॉग पर नमूना ईंधन रिकॉर्ड मिलते हैं।",
+    "es": "Se quitó el coste por km del consumo. Sin registros se añaden ejemplos de combustible.",
+    "pt": "Removido o custo por km do consumo. Sem registros, entram exemplos de combustível.",
+    "de": "Kosten pro km entfernt. Leere Fahrzeuglogs erhalten Beispiel-Tankeintäge."
   },
 
 "announcements": [
