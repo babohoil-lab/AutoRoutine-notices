@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "latestAppVersion": "1.11.10",
+  "latestAppVersion": "1.11.11",
   "latestAppSummary": {
-    "ko": "누적 연비에서 km당 비용을 빼고, 기록이 없으면 샘플 주유 기록을 넣습니다.",
-    "en": "Cost per km was removed from economy. Empty car logs get sample fuel records.",
-    "zh": "累计油耗中去掉每公里费用，无记录时提供示例加油记录。",
-    "ja": "累計燃費からkmあたり費用を外し、記録がなければサンプル給油を入れます。",
-    "hi": "माइलेज से प्रति किमी लागत हटाई गई। खाली लॉग पर नमूना ईंधन रिकॉर्ड मिलते हैं।",
-    "es": "Se quitó el coste por km del consumo. Sin registros se añaden ejemplos de combustible.",
-    "pt": "Removido o custo por km do consumo. Sem registros, entram exemplos de combustível.",
-    "de": "Kosten pro km entfernt. Leere Fahrzeuglogs erhalten Beispiel-Tankeintäge."
+    "ko": "차량 기록이 없으면 앱 시작 시 샘플 주유 기록을 준비합니다.",
+    "en": "Sample fuel records are prepared at app start when the car log is empty.",
+    "zh": "若无车辆记录，应用启动时会准备示例加油记录。",
+    "ja": "車両記録がなければ、起動時にサンプル給油記録を用意します。",
+    "hi": "वाहन रिकॉर्ड न हों तो ऐप शुरू होते ही नमूना ईंधन रिकॉर्ड तैयार होते हैं।",
+    "es": "Si no hay registros del vehículo, al iniciar se preparan ejemplos de combustible.",
+    "pt": "Se não houver registros do veículo, ao iniciar são preparados exemplos de combustível.",
+    "de": "Ohne Fahrzeugeinträge werden beim Start Beispiel-Tankeintäge vorbereitet."
   },
 
 "announcements": [
