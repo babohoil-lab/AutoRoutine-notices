@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "latestAppVersion": "1.11.08",
+  "latestAppVersion": "1.11.09",
   "latestAppSummary": {
-    "ko": "인터넷 조건은 실제 접속이 확인되고 3초 유지된 뒤에 앱을 실행합니다.",
-    "en": "Internet routines now launch apps only after working internet is confirmed and stays up for 3 seconds.",
-    "zh": "互联网条件需在确认可实际上网并保持3秒后才会启动应用。",
-    "ja": "インターネット条件は、実際の接続が確認され3秒続いてからアプリを起動します。",
-    "hi": "इंटरनेट रूटीन अब वास्तविक इंटरनेट की पुष्टि होने और 3 सेकंड बने रहने के बाद ही ऐप खोलती हैं।",
-    "es": "Las rutinas de internet abren apps solo cuando se confirma una conexión real que se mantiene 3 segundos.",
-    "pt": "As rotinas de internet abrem apps só depois de confirmar uma conexão real que se mantém por 3 segundos.",
-    "de": "Internet-Routinen starten Apps erst, wenn eine echte Verbindung bestätigt ist und 3 Sekunden besteht."
+    "ko": "차량 연비를 기간 누적으로 보고, 무료에서는 기록·즐겨찾기 개수를 제한합니다.",
+    "en": "Vehicle economy is now cumulative by period. Free plan limits records and favorites.",
+    "zh": "车辆油耗改为按期间累计显示，免费版限制记录与收藏数量。",
+    "ja": "車両の燃費を期間累計で表示し、無料版では記録・お気に入り数を制限します。",
+    "hi": "वाहन माइलेज अब अवधि के अनुसार संचयी है। मुफ़्त प्लान में रिकॉर्ड व पसंदीदा सीमित हैं।",
+    "es": "El consumo del vehículo es acumulado por periodo. La versión gratuita limita registros y favoritos.",
+    "pt": "O consumo do veículo agora é acumulado por período. O plano gratuito limita registros e favoritos.",
+    "de": "Fahrzeugverbrauch jetzt kumuliert nach Zeitraum. Die Gratisversion begrenzt Einträge und Favoriten."
   },
 
 "announcements": [
