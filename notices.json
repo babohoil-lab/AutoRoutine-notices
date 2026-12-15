@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "latestAppVersion": "1.11.13",
+  "latestAppVersion": "1.11.14",
   "latestAppSummary": {
-    "ko": "누적 연비는 가장 최근 주유를 제외하고 직전 주유까지의 닫힌 구간으로 계산합니다.",
-    "en": "Cumulative economy excludes the latest fill and uses the closed range ending at the previous fill.",
-    "zh": "累计油耗排除最近一次加油，按上一次加油为止的闭合区间计算。",
-    "ja": "累計燃費は直近の給油を除き、一つ前までの閉じた区間で計算します。",
-    "hi": "संचयी माइलेज नवीनतम भरान छोड़कर पिछली भरान तक के बंद अंतराल से गणना होता है।",
-    "es": "El consumo acumulado excluye la última carga y usa el tramo cerrado hasta la anterior.",
-    "pt": "O consumo acumulado exclui o último abastecimento e usa o trecho fechado até o anterior.",
-    "de": "Der Gesamtverbrauch lässt die letzte Tankung aus und nutzt den geschlossenen Abschnitt bis zur vorigen."
+    "ko": "주유 기록 표에서 주유소 열을 연료 단가로 바꿉니다.",
+    "en": "Fuel log table shows unit price instead of station.",
+    "zh": "加油记录表将加油站列改为燃料单价。",
+    "ja": "給油一覧のガソリンスタンド列を燃料単価に変更します。",
+    "hi": "ईंधन लॉग तालिका में स्टेशन कॉलम को इकाई मूल्य से बदलते हैं।",
+    "es": "La tabla de combustible muestra el precio unitario en lugar de la estación.",
+    "pt": "A tabela de combustível mostra o preço unitário em vez do posto.",
+    "de": "Die Tanktabelle zeigt den Literpreis statt der Tankstelle."
   },
 
 "announcements": [
